@@ -5,8 +5,10 @@
 - 📖 我的博客——[随朱波流](https://blog.azhubaby.com?utm_source=github.com)
 
 ## 独立开发作品
-- 📰 小报童导航站——[小报童导航站](https://xiaobaot.cn?utm_source=github.com)
-- 🛠️ 工具站——[工具站](https://toolskithub.com?utm_source=github.com)
+- 一站式画图、视频、音乐、配音站——[Anyaihub](https://anyaihub.com?utm_source=github.com)
+- 前端工具站——[工具站](https://toolskithub.com?utm_source=github.com)
+- 中国独立开发者导航站——[Chinese Indie](https://chineseindie.com?utm_source=github.com)
+- 小报童导航站——[小报童导航站](https://xiaobaot.cn?utm_source=github.com)
 
 ## 我的开源
 - [开源哄哄模拟器](https://hong.azhubaby.com/)，模仿DK的哄哄模拟器的开源版本，基于 Gemini AI + Next.js + Vercel 构建
